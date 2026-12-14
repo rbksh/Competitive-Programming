@@ -3,36 +3,37 @@
 using namespace std;
 
 int main() {
-#ifndef ONLINE_JUDGE
-    freopen("input.txt", "r", stdin);
-    freopen("output.txt", "w", stdout);
-#endif
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t;
-    cin >> t;
-
+    int t; cin >> t;
     while (t--) {
-        int n;
-        cin >> n;
-        vector<int> numbers(n);
-        for (int i = 0; i < n; i++) {
-            cin >> numbers[i];
-        }
-
-        int minValue = INT_MAX;
-        for (int i = 0; i < n; i++) {
-            for (int j = i + 1; j < n; j++) {
-                int value = numbers[i] + numbers[j] + j - i;
-                if (value < minValue) {
-                    minValue = value;
-                }
-            }
-        }
-
-        cout << minValue << "\n";
+    int n; cin >> n;
+    vector <int> v;
+    while (n--) {
+        int a; cin >> a;
+        v.push_back(a);
     }
 
-    return 0;
+    vector <int> results;
+    int size = v.size();
+    for (int i = 0; i < size-1; i++) {
+        for (int j = i+1; j < size; j++) {
+            int result = v[i] + v[j] + j - i;
+            results.push_back(result);
+        }
+    }
+    int minResult = INT_MAX;
+    int resultSize = results.size();
+    for (int i = 0; i < resultSize; i++) {
+        if (results[i] < minResult) {
+            minResult = results[i];
+        }
+    }
+
+    cout << minResult << "\n";
+
+    }
+
+   return 0;
 }
