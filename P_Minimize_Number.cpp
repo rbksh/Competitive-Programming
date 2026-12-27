@@ -1,6 +1,14 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+using vi = vector <int>;
+using vb = vector <bool>;
+using pii = pair<int, int>;
+using vii = vector <vi>;
+
+const int mod = 1000000007;
+
+
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);

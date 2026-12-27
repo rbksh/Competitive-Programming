@@ -1,13 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <string>
-#include <algorithm>
-#include <numeric>
-#include <map>
-#include <unordered_map>
-#include <queue>
-#include <set>
-
+#include <bits/stdc++.h>
 using namespace std;
 
 long long calcFunction(long long n) {
@@ -19,10 +10,9 @@ long long calcFunction(long long n) {
 }
 
 int main() {
-    long long n;
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
-    if (!(cin >> n)) return 0;
+    long long n; cin >> n;
 
     cout << calcFunction(n) << endl;
     return 0;

@@ -1,17 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <string>
-#include <cmath>
-#include <iomanip>
-#include <algorithm>
-#include <numeric>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <stack>
-#include <queue>
-#include <utility>
+#include <bits/stdc++.h>
 using namespace std;
 
 constexpr int MAXN = 200005;
